@@ -1,0 +1,2 @@
+Untuk logo navbar V3, masukkan file logo ke assets/images/logo-tjkt.png.
+Folder ini dapat dipakai untuk menyimpan file logo alternatif atau favicon.

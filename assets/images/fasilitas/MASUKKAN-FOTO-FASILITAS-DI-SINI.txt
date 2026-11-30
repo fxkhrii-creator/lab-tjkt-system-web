@@ -1,0 +1,19 @@
+MASUKKAN FOTO ASLI FASILITAS LAB TJKT KE FOLDER INI.
+
+Gunakan nama file persis berikut agar langsung tampil pada website:
+- fasilitas-workstation.jpg
+- fasilitas-software.jpg
+- fasilitas-server.jpg
+- fasilitas-komponen-pc.jpg
+- fasilitas-router-switch.jpg
+- fasilitas-kabel-jaringan.jpg
+- fasilitas-tools.jpg
+- fasilitas-inventaris.jpg
+- fasilitas-access-point.jpg
+- fasilitas-alat-pengujian.jpg
+
+Catatan:
+- Gunakan dokumentasi asli Lab Software / Lab Hardware sekolah.
+- Jangan gunakan foto generik seolah-olah itu fasilitas sekolah.
+- Format yang disiapkan JPG. Jika memakai PNG/WebP, ubah ekstensi pada atribut src.
+- Foto sebaiknya landscape, jelas, dan tidak menampilkan data pribadi siswa tanpa izin.

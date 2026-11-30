@@ -1,0 +1,3 @@
+LOGO: simpan sebagai logo-tjkt.png langsung di folder images ini.
+Foto utama: hero-laboratorium.jpg, profil-laboratorium.jpg, lab-software.jpg, lab-hardware.jpg, galeri-01.jpg, galeri-02.jpg, galeri-03.jpg.
+Foto fasilitas: masukkan ke subfolder images/fasilitas/ sesuai daftar nama file di folder tersebut.

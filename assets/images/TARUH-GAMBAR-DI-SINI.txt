@@ -1,0 +1,18 @@
+MASUKKAN FOTO DAN LOGO KE FOLDER INI.
+
+LOGO NAVBAR:
+- logo-tjkt.png  <-- file logo jurusan TJKT, akan otomatis tampil di navbar.
+
+FOTO WEBSITE:
+- hero-laboratorium.jpg (foto lebar bagian paling atas)
+- profil-laboratorium.jpg (foto pengenalan lab)
+- lab-software.jpg (foto ruang Lab Software)
+- lab-hardware.jpg (foto ruang Lab Hardware)
+- galeri-01.jpg
+- galeri-02.jpg
+- galeri-03.jpg
+
+Gunakan nama file persis seperti di atas agar otomatis tampil. Format JPG/JPEG/PNG boleh, tetapi jika ekstensi diubah, sesuaikan juga src pada HTML.
+Logo sebaiknya PNG transparan atau gambar persegi dengan resolusi yang cukup. Jika logo belum dimasukkan, ikon jaringan sementara tetap tampil.
+
+Foto fasilitas tambahan dimasukkan ke subfolder assets/images/fasilitas/. Lihat file MASUKKAN-FOTO-FASILITAS-DI-SINI.txt di folder tersebut untuk daftar nama file.
